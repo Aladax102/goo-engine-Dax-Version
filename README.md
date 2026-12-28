@@ -4,12 +4,12 @@ linking to external resources instead of including content in-line.
 See 'release/text/readme.html' for the end user read-me.
 -->
 
-For some reason, this version it's only version works on PC.
-But i need make some modifies.
+For some reason, this is the only version that works on my PC.
+But i need make some changes.
 
-Soo if you want, you can test on your pc.
+Soo if you want, you can test it on your pc.
 
-I used the Visual Studio 2022 for make build
+I used the Visual Studio 2022 to build it
 
 Anyway, Dax out ;D
 
