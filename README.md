@@ -4,7 +4,7 @@ linking to external resources instead of including content in-line.
 See 'release/text/readme.html' for the end user read-me.
 -->
 
-For some reason, this verson it's only verson works on PC.
+For some reason, this version it's only version works on PC.
 But i need make some modifies.
 
 Soo if you want, you can test on your pc.
