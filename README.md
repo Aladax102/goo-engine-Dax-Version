@@ -5,6 +5,7 @@ See 'release/text/readme.html' for the end user read-me.
 -->
 
 For some reason, this is the only version that works on my PC.
+
 But i need make some changes.
 
 Soo if you want, you can test it on your pc.
